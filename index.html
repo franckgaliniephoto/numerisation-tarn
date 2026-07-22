@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ============================================================
+     À PERSONNALISER AVANT MISE EN LIGNE
+     1. Remplacer https://numerisation.franckgphotographie.fr par l'URL finale
+        (commande fournie dans le README.md)
+     2. Vérifier les horaires (bloc JSON-LD + section "Infos pratiques")
+     3. Vérifier les coordonnées GPS (43.9582 / 2.2272)
+     4. Ajuster les formats réellement traités dans la section "Services"
+     ============================================================ -->
+
+<title>Numérisation VHS, Super 8, Diapos &amp; Argentique | Albi – Tarn</title>
+<meta name="description" content="Numérisation de VHS, K7, Super 8, diapositives et négatifs, développement photo argentique, transfert de CD et de vinyles sur clé USB. Studio à Saint-Juéry, à 5 min d'Albi (Tarn). 07 57 81 36 40.">
+<link rel="canonical" href="https://numerisation.franckgphotographie.fr/">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="Franck G Photographie">
+<meta name="geo.region" content="FR-81">
+<meta name="geo.placename" content="Saint-Juéry, Albi, Tarn">
+<meta name="geo.position" content="43.9582;2.2272">
+<meta name="ICBM" content="43.9582, 2.2272">
+<meta name="theme-color" content="#14171B">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Franck G Photographie">
+<meta property="og:title" content="Numérisation VHS, Super 8, diapositives et photo argentique — Albi / Tarn">
+<meta property="og:description" content="Cassettes vidéo, bobines Super 8, diapositives, pellicules, CD et vinyles. Dépôt et retrait au studio de Saint-Juéry, à 5 minutes d'Albi. Devis gratuit, originaux rendus.">
+<meta property="og:url" content="https://numerisation.franckgphotographie.fr/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Numérisation VHS, Super 8, diapositives et photo argentique — Albi / Tarn">
+<meta name="twitter:description" content="Cassettes vidéo, bobines Super 8, diapositives, pellicules, CD et vinyles. Dépôt et retrait au studio de Saint-Juéry, à 5 minutes d'Albi.">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;600&display=swap">
+
+<style>
+:root{
+  --lightbox:#E8EBEE;
+  --card:#FFFFFF;
+  --ink:#14171B;
+  --ink-2:#4C555F;
+  --line:rgba(20,23,27,.14);
+  --cyan:#0B6E87;
+  --grease:#D14A1E;
+  --sans:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  --display:"Archivo",var(--sans);
+  --mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  --pad:clamp(18px,4vw,40px);
+  --gap:clamp(56px,8vw,104px);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--lightbox);
+  background-image:radial-gradient(120% 70% at 50% -10%,#FBFCFD 0%,rgba(251,252,253,0) 60%);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:17.5px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block}
+a{color:var(--cyan)}
+:focus-visible{outline:3px solid var(--grease);outline-offset:3px;border-radius:2px}
+
+.wrap{max-width:1140px;margin:0 auto;padding-inline:var(--pad)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:12px 18px;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* ---------- typographie ---------- */
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1.06;letter-spacing:-.022em;margin:0}
+h2{font-size:clamp(1.65rem,4.2vw,2.6rem);text-wrap:balance}
+h3{font-size:1.16rem;font-weight:600;letter-spacing:-.01em;line-height:1.25}
+p{margin:0 0 1em}
+.lede{font-size:clamp(1.06rem,2.1vw,1.24rem);color:var(--ink-2);max-width:62ch}
+.eyebrow{
+  font-family:var(--mono);font-size:.735rem;font-weight:500;
+  letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);
+  margin:0 0 .9rem;display:flex;align-items:center;gap:.7em;flex-wrap:wrap;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--cyan);flex:none}
+.section{padding-block:var(--gap)}
+.section__head{max-width:70ch;margin-bottom:clamp(28px,4vw,44px)}
+.section__head p{margin-top:.9rem;color:var(--ink-2)}
+
+/* ---------- barre fixe ---------- */
+.topbar{
+  position:sticky;top:0;z-index:50;background:var(--ink);color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.1);
+}
+.topbar .wrap{display:flex;align-items:center;gap:14px;min-height:60px;padding-block:9px}
+.brand{font-family:var(--display);font-weight:800;font-size:.98rem;letter-spacing:-.01em;color:#fff;text-decoration:none;line-height:1.15}
+.brand span{display:block;font-family:var(--mono);font-weight:500;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:#96A2AE;margin-top:2px}
+.topnav{display:none;margin-left:auto;gap:22px}
+.topnav a{color:#D5DBE1;text-decoration:none;font-size:.9rem}
+.topnav a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.tel-pill{
+  margin-left:auto;background:var(--grease);color:#fff;text-decoration:none;
+  font-family:var(--mono);font-weight:500;font-size:.9rem;letter-spacing:.01em;
+  padding:11px 16px;border-radius:3px;white-space:nowrap;
+}
+.tel-pill:hover{background:#B93D15}
+@media(min-width:960px){
+  .topnav{display:flex}
+  .tel-pill{margin-left:24px}
+}
+
+/* ---------- hero ---------- */
+.hero{padding-top:clamp(44px,7vw,84px);padding-bottom:clamp(30px,4vw,46px)}
+.hero h1{font-size:clamp(2.05rem,6.1vw,4.05rem);max-width:19ch;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--cyan)}
+.hero .lede{margin-top:1.4rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:2rem;align-items:center}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;text-decoration:none;
+  font-weight:600;font-size:1.02rem;padding:15px 22px;border-radius:3px;
+  border:1.5px solid transparent;transition:background .15s,color .15s;
+}
+.btn--call{background:var(--grease);color:#fff}
+.btn--call:hover{background:#B93D15}
+.btn--ghost{border-color:rgba(20,23,27,.28);color:var(--ink)}
+.btn--ghost:hover{background:rgba(20,23,27,.06)}
+.hero-note{font-family:var(--mono);font-size:.76rem;letter-spacing:.05em;color:var(--ink-2);margin-top:1.1rem}
+
+/* ---------- pellicule (élément signature) ---------- */
+.strip-zone{padding-bottom:clamp(40px,6vw,72px);overflow:hidden}
+.strip{
+  background:#1B1F24;transform:rotate(-.9deg);
+  box-shadow:0 18px 40px -26px rgba(20,23,27,.75);
+}
+.holes{
+  height:15px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='15'%3E%3Crect x='5' y='3' width='18' height='9' rx='2.5' fill='%23E8EBEE'/%3E%3C/svg%3E");
+  background-repeat:repeat-x;background-position:center;
+}
+.frames{display:flex;gap:4px;padding:4px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.frames::-webkit-scrollbar{display:none}
+.frame{
+  position:relative;flex:1 0 172px;scroll-snap-align:center;
+  background:#262C33;border:1px solid rgba(255,255,255,.08);
+  padding:16px 14px 14px;min-height:120px;
+  display:flex;flex-direction:column;justify-content:space-between;
+}
+.frame__no{font-family:var(--mono);font-size:.66rem;letter-spacing:.13em;color:#7F8B97}
+.frame__name{margin:0;font-family:var(--display);font-weight:600;font-size:.98rem;color:#F2F5F7;line-height:1.2;letter-spacing:-.01em}
+.frame--marked .frame__name{color:#fff}
+.mark{position:absolute;inset:-12px -8px;pointer-events:none;overflow:visible}
+.mark path{
+  fill:none;stroke:var(--grease);stroke-width:5;stroke-linecap:round;stroke-linejoin:round;
+  stroke-dasharray:900;stroke-dashoffset:900;animation:draw 1.15s .45s ease-out forwards;
+}
+@keyframes draw{to{stroke-dashoffset:0}}
+.strip-cap{
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;
+  color:var(--grease);margin-top:18px;
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .mark path{animation:none;stroke-dashoffset:0}
+}
+
+/* ---------- services ---------- */
+.grid{display:grid;gap:clamp(14px,1.6vw,20px);grid-template-columns:repeat(auto-fit,minmax(272px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:3px;
+  padding:clamp(20px,2.6vw,28px);display:flex;flex-direction:column;
+}
+.card__ico{color:var(--cyan);margin-bottom:16px}
+.card h3{margin-bottom:.55rem}
+.card p{color:var(--ink-2);font-size:.97rem;margin-bottom:1rem}
+.card .spec{
+  margin-top:auto;padding-top:14px;border-top:1px solid var(--line);
+  font-family:var(--mono);font-size:.735rem;line-height:1.75;letter-spacing:.02em;color:var(--ink-2);margin-bottom:0;
+}
+
+/* ---------- étapes ---------- */
+.steps{display:grid;gap:clamp(18px,2.4vw,30px);grid-template-columns:repeat(auto-fit,minmax(250px,1fr));counter-reset:s}
+.step{border-top:2px solid var(--ink);padding-top:18px}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-family:var(--mono);font-size:.78rem;letter-spacing:.12em;color:var(--grease);display:block;margin-bottom:10px;
+}
+.step h3{margin-bottom:.5rem}
+.step p{color:var(--ink-2);font-size:.97rem;margin:0}
+
+/* ---------- bandeau sombre : formats ---------- */
+.dark{background:var(--ink);color:#E4E9ED}
+.dark h2{color:#fff}
+.dark .eyebrow{color:#8FC6D8}
+.dark .eyebrow::before{background:#8FC6D8}
+.dark .section__head p{color:#A9B4BF}
+.fmt{display:grid;gap:1px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.13);border-radius:3px;overflow:hidden}
+.fmt__row{background:var(--ink);padding:18px clamp(16px,2vw,24px);display:grid;gap:6px}
+.fmt__k{font-family:var(--display);font-weight:600;font-size:1rem;color:#fff}
+.fmt__v{font-family:var(--mono);font-size:.79rem;line-height:1.7;color:#9FADB9;letter-spacing:.02em}
+@media(min-width:760px){
+  .fmt__row{grid-template-columns:minmax(200px,.9fr) 2.1fr;align-items:baseline;gap:24px}
+}
+
+/* ---------- arguments ---------- */
+.args{display:grid;gap:clamp(16px,2vw,26px);grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.arg h3{margin-bottom:.45rem;color:var(--ink)}
+.arg p{color:var(--ink-2);font-size:.95rem;margin:0}
+.arg__tick{color:var(--grease);font-family:var(--mono);font-size:.8rem;letter-spacing:.1em;display:block;margin-bottom:10px}
+
+/* ---------- zone desservie ---------- */
+.zone{display:grid;gap:clamp(18px,2.4vw,28px);grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.zone__col h3{font-family:var(--mono);font-weight:500;font-size:.75rem;letter-spacing:.13em;text-transform:uppercase;color:var(--cyan);margin-bottom:12px}
+.zone__col ul{list-style:none;margin:0;padding:0;font-size:.95rem;color:var(--ink-2);columns:2;column-gap:20px}
+.zone__col li{margin-bottom:5px;break-inside:avoid}
+@media(min-width:560px){.zone__col ul{columns:1}}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:860px}
+.faq details{border-bottom:1px solid var(--line);padding:4px 0}
+.faq summary{
+  list-style:none;cursor:pointer;padding:19px 40px 19px 0;position:relative;
+  font-family:var(--display);font-weight:600;font-size:1.06rem;letter-spacing:-.01em;line-height:1.35;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);
+  font-family:var(--mono);font-size:1.35rem;color:var(--grease);line-height:1;
+}
+.faq details[open] summary::after{content:"–"}
+.faq summary:hover{color:var(--cyan)}
+.faq .answer{padding:0 clamp(0px,4vw,48px) 22px 0;color:var(--ink-2);font-size:1rem}
+.faq .answer p:last-child{margin-bottom:0}
+
+/* ---------- infos pratiques ---------- */
+.infos{display:grid;gap:clamp(24px,3.5vw,48px);grid-template-columns:1fr}
+@media(min-width:880px){.infos{grid-template-columns:1.05fr 1fr}}
+.contact-line{font-family:var(--display);font-weight:800;font-size:clamp(1.5rem,4vw,2.15rem);letter-spacing:-.02em;text-decoration:none;color:var(--ink);display:inline-block;margin-bottom:.35rem}
+.contact-line:hover{color:var(--grease)}
+address{font-style:normal;font-size:1.05rem;line-height:1.7}
+.hours{width:100%;border-collapse:collapse;font-size:.95rem;margin-top:8px}
+.hours th,.hours td{text-align:left;padding:10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.hours th{font-weight:600;width:38%}
+.hours td{font-family:var(--mono);font-size:.82rem;color:var(--ink-2);letter-spacing:.01em}
+
+/* ---------- pied de page ---------- */
+.foot{background:var(--ink);color:#8C99A5;font-size:.86rem;padding-block:40px}
+.foot a{color:#C9D3DB}
+.foot .kw{font-family:var(--mono);font-size:.72rem;line-height:1.9;color:#69747F;letter-spacing:.02em;margin-top:18px;max-width:90ch}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#contenu">Franck G Photographie<span>Labo &amp; numérisation · Tarn</span></a>
+    <nav class="topnav" aria-label="Navigation principale">
+      <a href="#services">Prestations</a>
+      <a href="#deroulement">Déroulement</a>
+      <a href="#formats">Formats</a>
+      <a href="#zone">Zone</a>
+      <a href="#faq">Questions</a>
+      <a href="#infos">Adresse</a>
+    </nav>
+    <a class="tel-pill" href="tel:+33757813640">07 57 81 36 40</a>
+  </div>
+</header>
+
+<main id="contenu">
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Labo photo &amp; transfert numérique — Saint-Juéry, à 5 min d'Albi (81)</p>
+    <h1>Numérisation VHS, Super&nbsp;8, diapositives et <em>photo argentique</em> dans le Tarn</h1>
+    <p class="lede">Cassettes vidéo, bobines de films de famille, diapositives, négatifs, pellicules à développer, CD et vinyles : vous déposez au studio, je m'occupe du reste, vous repartez avec vos fichiers sur clé USB et vos originaux.</p>
+    <div class="cta-row">
+      <a class="btn btn--call" href="tel:+33757813640">Appeler le 07 57 81 36 40</a>
+      <a class="btn btn--ghost" href="#infos">Adresse et horaires</a>
+    </div>
+    <p class="hero-note">Devis gratuit sur place · Dépôt et retrait à Saint-Juéry · Vos originaux vous sont rendus</p>
+  </div>
+</section>
+
+<div class="strip-zone">
+  <div class="wrap">
+    <div class="strip">
+      <div class="holes" aria-hidden="true"></div>
+      <div class="frames">
+        <article class="frame">
+          <span class="frame__no">01</span>
+          <p class="frame__name">Pellicules à développer</p>
+        </article>
+        <article class="frame">
+          <span class="frame__no">02</span>
+          <p class="frame__name">Négatifs &amp; diapositives</p>
+        </article>
+        <article class="frame frame--marked">
+          <svg class="mark" viewBox="0 0 200 140" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M22,72 C20,34 62,14 108,15 C158,16 186,34 185,70 C184,104 142,126 96,124 C50,122 18,104 20,68 C22,42 44,26 72,20"/>
+          </svg>
+          <span class="frame__no">03</span>
+          <p class="frame__name">Cassettes VHS &amp; vidéo</p>
+        </article>
+        <article class="frame">
+          <span class="frame__no">04</span>
+          <p class="frame__name">Films Super 8 &amp; 8 mm</p>
+        </article>
+        <article class="frame">
+          <span class="frame__no">05</span>
+          <p class="frame__name">CD &amp; cassettes audio</p>
+        </article>
+        <article class="frame">
+          <span class="frame__no">06</span>
+          <p class="frame__name">Vinyles 33, 45 et 78&nbsp;t</p>
+        </article>
+      </div>
+      <div class="holes" aria-hidden="true"></div>
+    </div>
+    <p class="strip-cap">↑ La demande n°1 au studio : la cassette VHS</p>
+  </div>
+</div>
+
+<!-- ================= SERVICES ================= -->
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="section__head">
+      <p class="eyebrow">Les prestations</p>
+      <h2>Tout ce que je numérise et développe au studio</h2>
+      <p>Une seule adresse pour vos vieux supports : films argentiques, bandes magnétiques, disques. Vous n'avez pas besoin de savoir de quel format il s'agit — apportez la boîte, on regarde ensemble.</p>
+    </div>
+
+    <div class="grid">
+
+      <article class="card">
+        <svg class="card__ico" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1.5"/><path d="M5 5v14M19 5v14"/><circle cx="8.2" cy="8.2" r=".9" fill="currentColor" stroke="none"/><circle cx="8.2" cy="15.8" r=".9" fill="currentColor" stroke="none"/><circle cx="15.8" cy="8.2" r=".9" fill="currentColor" stroke="none"/><circle cx="15.8" cy="15.8" r=".9" fill="currentColor" stroke="none"/></svg>
+        <h3>Développement photo argentique</h3>
+        <p>Vos pellicules exposées sont développées, puis restituées en négatifs, en tirages papier et en fichiers numériques haute définition. Y compris les pellicules retrouvées dans un tiroir, même anciennes.</p>
+        <!-- Vérifiez que cette liste correspond aux formats que vous traitez réellement -->
+        <p class="spec">135 (24×36) · 120 · appareil jetable<br>Couleur C-41 · Noir &amp; blanc</p>
+      </article>
+
+      <article class="card">
+        <svg class="card__ico" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="1.5"/><rect x="7" y="7" width="10" height="10"/></svg>
+        <h3>Numérisation de négatifs et de diapositives</h3>
+        <p>Boîtes de diapositives, planches de négatifs, plaques oubliées au grenier : chaque vue est numérisée en haute définition, dépoussiérée et redressée, prête à être partagée ou retirée sur papier.</p>
+        <p class="spec">Diapos sous cache 5×5 · Négatifs 135 et 120<br>6×6 · 6×9 · plan-film · planches contact</p>
+      </article>
+
+      <article class="card">
+        <svg class="card__ico" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="1.5"/><circle cx="8.5" cy="12" r="2.6"/><circle cx="15.5" cy="12" r="2.6"/></svg>
+        <h3>Cassettes vidéo sur clé USB ou DVD</h3>
+        <p>VHS, VHS-C, Hi8, Video8, MiniDV… Une bande magnétique se démagnétise et se colle avec le temps : plus on attend, plus l'image se dégrade. La copie numérique, elle, ne vieillit plus.</p>
+        <p class="spec">VHS · VHS-C · S-VHS · Hi8 · Video8<br>Digital8 · MiniDV · Betamax</p>
+      </article>
+
+      <article class="card">
+        <svg class="card__ico" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.2"/><circle cx="12" cy="6.6" r="1.7"/><circle cx="16.7" cy="14.7" r="1.7"/><circle cx="7.3" cy="14.7" r="1.7"/></svg>
+        <h3>Bobines de films Super 8 et 8 mm</h3>
+        <p>Les films de famille tournés en Super 8, 8 mm ou 9,5 mm sont numérisés image par image, puis livrés en fichier vidéo lisible sur un téléviseur, un ordinateur ou un téléphone.</p>
+        <p class="spec">Super 8 · 8 mm · 9,5 mm Pathé<br>Bobines 15 m à 240 m · muet ou sonore</p>
+      </article>
+
+      <article class="card">
+        <svg class="card__ico" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1.5"/><circle cx="9" cy="11" r="1.9"/><circle cx="15" cy="11" r="1.9"/><path d="M7 16h10"/></svg>
+        <h3>Cassettes audio et CD sur clé USB</h3>
+        <p>Cassettes audio, K7 dictaphone, DAT, CD gravés ou du commerce : le son est transféré en fichiers MP3 ou WAV, classés et nommés, sur la clé USB de votre choix.</p>
+        <p class="spec">K7 audio · microcassette · DAT<br>MiniDisc · CD audio · CD de données</p>
+      </article>
+
+      <article class="card">
+        <svg class="card__ico" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.6"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/></svg>
+        <h3>Vinyles sur clé USB</h3>
+        <p>Vos 33, 45 et 78 tours sont enregistrés piste par piste. Les disques que l'on ne trouve plus nulle part — enregistrements de famille, pressages locaux, orchestres du Tarn — redeviennent écoutables.</p>
+        <p class="spec">33 tours · 45 tours · 78 tours<br>Découpage par piste · MP3 ou WAV</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= DÉROULEMENT ================= -->
+<section class="section" id="deroulement" style="padding-top:0">
+  <div class="wrap">
+    <div class="section__head">
+      <p class="eyebrow">Comment ça se passe</p>
+      <h2>Trois étapes, et vos originaux vous reviennent</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>Vous déposez au studio</h3>
+        <p>23 avenue Germain Téqui à Saint-Juéry, à cinq minutes d'Albi, avec un parking devant. On regarde vos supports ensemble et je vous annonce le prix et le délai avant de commencer.</p>
+      </div>
+      <div class="step">
+        <h3>Je m'occupe de tout</h3>
+        <p>Vous n'avez ni colis à préparer, ni envoi à suivre, ni matériel à brancher. Je prends la commande en charge d'un bout à l'autre, et un appel suffit pour savoir où elle en est.</p>
+      </div>
+      <div class="step">
+        <h3>Vous récupérez le tout</h3>
+        <p>Vos fichiers sur clé USB, sur votre disque dur ou par lien de téléchargement — et vos cassettes, bobines et diapositives d'origine, que je vous rends systématiquement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FORMATS (bandeau sombre) ================= -->
+<section class="section dark" id="formats">
+  <div class="wrap">
+    <div class="section__head">
+      <p class="eyebrow">Formats acceptés</p>
+      <h2>Vous ne savez pas ce que vous avez ? C'est probablement là-dedans.</h2>
+      <p>Un doute sur une cassette bizarre ou une bobine sans étiquette ? Passez-la voir au studio, l'identification est gratuite.</p>
+    </div>
+    <div class="fmt">
+      <div class="fmt__row"><span class="fmt__k">Vidéo</span><span class="fmt__v">VHS · VHS-C · S-VHS · Hi8 · Video8 · Digital8 · MiniDV · Betamax · DVD-R gravé</span></div>
+      <div class="fmt__row"><span class="fmt__k">Films</span><span class="fmt__v">Super 8 · 8 mm (Double 8) · 9,5 mm Pathé · bobines de 15 à 240 mètres</span></div>
+      <div class="fmt__row"><span class="fmt__k">Photo argentique</span><span class="fmt__v">Pellicule 135 · 120 · appareil jetable · développement couleur et noir &amp; blanc</span></div>
+      <div class="fmt__row"><span class="fmt__k">Négatifs et diapos</span><span class="fmt__v">Négatifs 24×36 et 120 · diapositives sous cache · 6×6 · 6×9 · plan-film</span></div>
+      <div class="fmt__row"><span class="fmt__k">Audio</span><span class="fmt__v">Cassette audio · microcassette dictaphone · DAT · MiniDisc · CD audio</span></div>
+      <div class="fmt__row"><span class="fmt__k">Disques</span><span class="fmt__v">Vinyle 33 tours · 45 tours · 78 tours</span></div>
+      <div class="fmt__row"><span class="fmt__k">Restitution</span><span class="fmt__v">Clé USB · votre disque dur externe · DVD · lien de téléchargement · MP4 · JPEG · MP3 · WAV</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ARGUMENTS ================= -->
+<section class="section">
+  <div class="wrap">
+    <div class="section__head">
+      <p class="eyebrow">Pourquoi passer par le studio</p>
+      <h2>Un interlocuteur à cinq minutes de chez vous</h2>
+      <p>Confier des bobines irremplaçables à un site internet, c'est remplir un formulaire, faire un colis et attendre. Ici, vous montrez ce que vous avez, vous savez ce que ça coûte avant de laisser quoi que ce soit, et si vous avez une question dans quinze jours, vous appelez ou vous repassez.</p>
+    </div>
+    <div class="args">
+      <div class="arg"><span class="arg__tick">✓ 01</span><h3>Dépôt en main propre</h3><p>Vous déposez et vous récupérez sur place, à Saint-Juéry. Aucun colis à préparer, aucun envoi à suivre.</p></div>
+      <div class="arg"><span class="arg__tick">✓ 02</span><h3>Un interlocuteur unique</h3><p>C'est moi qui vous reçois, qui suis votre commande et qui vous rappelle. Pas de plateforme, pas de numéro surtaxé.</p></div>
+      <div class="arg"><span class="arg__tick">✓ 03</span><h3>Le prix annoncé avant</h3><p>Le devis est gratuit et donné au dépôt, après avoir vu les supports. Pas de mauvaise surprise à la reprise.</p></div>
+      <div class="arg"><span class="arg__tick">✓ 04</span><h3>Un œil de photographe</h3><p>Le rendu est contrôlé avant de vous être remis, et je vous dis franchement ce qu'il est possible de tirer de chaque support.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ZONE DESSERVIE ================= -->
+<section class="section" id="zone" style="padding-top:0">
+  <div class="wrap">
+    <div class="section__head">
+      <p class="eyebrow">Zone desservie</p>
+      <h2>Un labo pour tout le Tarn, à cinq minutes d'Albi</h2>
+      <p>Le studio se trouve à Saint-Juéry, aux portes d'Albi. Des clients viennent y déposer leurs cassettes et leurs bobines depuis l'ensemble du département — et souvent, une visite suffit pour tout confier d'un coup.</p>
+    </div>
+    <div class="zone">
+      <div class="zone__col">
+        <h3>Albigeois</h3>
+        <ul>
+          <li>Albi</li><li>Saint-Juéry</li><li>Lescure-d'Albigeois</li><li>Arthès</li><li>Cunac</li><li>Cambon d'Albi</li><li>Le Séquestre</li><li>Puygouzon</li><li>Castelnau-de-Lévis</li><li>Marssac-sur-Tarn</li><li>Terssac</li><li>Fréjairolles</li><li>Rouffiac</li><li>Saint-Grégoire</li>
+        </ul>
+      </div>
+      <div class="zone__col">
+        <h3>Nord et Ségala</h3>
+        <ul>
+          <li>Carmaux</li><li>Blaye-les-Mines</li><li>Cagnac-les-Mines</li><li>Saint-Benoît-de-Carmaux</li><li>Valdériès</li><li>Monestiés</li><li>Pampelonne</li><li>Cordes-sur-Ciel</li><li>Mirandol-Bourgnounac</li><li>Valence-d'Albigeois</li>
+        </ul>
+      </div>
+      <div class="zone__col">
+        <h3>Vignoble et ouest</h3>
+        <ul>
+          <li>Gaillac</li><li>Lisle-sur-Tarn</li><li>Rabastens</li><li>Saint-Sulpice-la-Pointe</li><li>Lavaur</li><li>Graulhet</li><li>Briatexte</li><li>Salvagnac</li><li>Cadalen</li><li>Técou</li>
+        </ul>
+      </div>
+      <div class="zone__col">
+        <h3>Sud et vallée du Tarn</h3>
+        <ul>
+          <li>Castres</li><li>Mazamet</li><li>Aussillon</li><li>Labruguière</li><li>Roquecourbe</li><li>Brassac</li><li>Lacaune</li><li>Réalmont</li><li>Villefranche-d'Albigeois</li><li>Alban</li><li>Ambialet</li><li>Trébas</li><li>Puylaurens</li><li>Soual</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="section__head">
+      <p class="eyebrow">Questions fréquentes</p>
+      <h2>Ce que l'on me demande le plus souvent</h2>
+    </div>
+    <div class="faq">
+
+      <details>
+        <summary>Où faire numériser une cassette VHS dans le Tarn ?</summary>
+        <div class="answer"><p>Au studio Franck G Photographie, 23 avenue Germain Téqui à Saint-Juéry, à cinq minutes du centre d'Albi. Le dépôt se fait aux heures d'ouverture, sans rendez-vous, et le devis est établi devant vous. C'est aussi le point de dépôt pour les habitants de Carmaux, Gaillac, Réalmont, Valence-d'Albigeois et de tout l'Albigeois.</p></div>
+      </details>
+
+      <details>
+        <summary>Combien coûte la numérisation d'une VHS ou d'une bobine Super 8 ?</summary>
+        <div class="answer"><p>Le tarif dépend du format, de la durée des bandes et du nombre de supports : une pile de dix cassettes ne se facture pas comme une cassette isolée. Le prix vous est communiqué gratuitement au dépôt, ou par téléphone au 07 57 81 36 40 si vous savez déjà ce que vous avez.</p></div>
+      </details>
+
+      <details>
+        <summary>Combien de temps faut-il pour numériser mes supports ?</summary>
+        <div class="answer"><p>Une cassette se lit en temps réel : deux heures de VHS demandent deux heures de transfert. Le délai dépend donc surtout du volume déposé et il vous est annoncé dès le dépôt. Si vous avez une échéance précise — un anniversaire, un départ, un montage à préparer — dites-le, on organise le travail en conséquence.</p></div>
+      </details>
+
+      <details>
+        <summary>Peut-on encore faire développer une pellicule argentique aujourd'hui ?</summary>
+        <div class="answer"><p>Oui, et la demande est même repartie à la hausse. Les pellicules couleur et noir &amp; blanc, en 135 comme en 120, ainsi que les appareils jetables, sont pris en charge au studio. Une pellicule oubliée depuis quinze ans dans un tiroir donne encore, très souvent, des images tout à fait exploitables.</p></div>
+      </details>
+
+      <details>
+        <summary>Mes bobines sont abîmées, collées ou moisies : c'est perdu ?</summary>
+        <div class="answer"><p>Pas forcément. Une amorce cassée, une bande collée ou un léger voile de moisissure se traitent régulièrement. En revanche, ce sont des supports qui continuent de se dégrader tant qu'ils dorment dans un carton : plus tôt on les regarde, plus il en reste à sauver. Apportez-les, le diagnostic ne coûte rien.</p></div>
+      </details>
+
+      <details>
+        <summary>Sur quel support est-ce que je récupère mes fichiers ?</summary>
+        <div class="answer"><p>Sur une clé USB, sur votre propre disque dur externe si vous préférez, sur DVD, ou par lien de téléchargement. Les vidéos sont livrées en MP4, les photos en JPEG haute définition, les enregistrements sonores en MP3 ou en WAV — des formats lisibles sur n'importe quel ordinateur, téléphone ou téléviseur récent.</p></div>
+      </details>
+
+      <details>
+        <summary>Je n'ai plus de magnétoscope ni de projecteur, est-ce un problème ?</summary>
+        <div class="answer"><p>Aucun. C'est même la raison pour laquelle la plupart des gens viennent : le matériel de lecture a disparu des maisons alors que les cassettes et les bobines, elles, sont toujours là. Vous n'avez rien à brancher ni à tester chez vous, apportez simplement vos supports.</p></div>
+      </details>
+
+      <details>
+        <summary>Faut-il prendre rendez-vous pour déposer ?</summary>
+        <div class="answer"><p>Non, le dépôt se fait librement pendant les heures d'ouverture, du lundi au vendredi. Un appel au 07 57 81 36 40 reste utile si vous arrivez avec un carton entier ou si vous faites la route depuis Castres, Mazamet ou Lavaur — cela évite un déplacement pour rien.</p></div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= INFOS PRATIQUES ================= -->
+<section class="section dark" id="infos">
+  <div class="wrap">
+    <div class="section__head">
+      <p class="eyebrow">Infos pratiques</p>
+      <h2>Passez au studio, ou appelez-moi</h2>
+    </div>
+    <div class="infos">
+      <div>
+        <a class="contact-line" href="tel:+33757813640" style="color:#fff">07 57 81 36 40</a>
+        <address style="color:#B7C1CA">
+          <strong style="color:#fff">Studio Franck G Photographie</strong><br>
+          23 avenue Germain Téqui<br>
+          81160 Saint-Juéry (Tarn)<br>
+          <a href="mailto:franckgalinie.photo@gmail.com" style="color:#8FC6D8">franckgalinie.photo@gmail.com</a>
+        </address>
+        <p style="margin-top:22px">
+          <a class="btn btn--call" href="https://www.google.com/maps/dir/?api=1&amp;destination=23+avenue+Germain+T%C3%A9qui+81160+Saint-Ju%C3%A9ry" target="_blank" rel="noopener">Itinéraire vers le studio</a>
+        </p>
+        <p style="color:#8C99A5;font-size:.92rem;margin-top:18px">Parking devant le studio. Accès de plain-pied.</p>
+      </div>
+      <div>
+        <!-- Vérifiez ces horaires et reportez toute modification dans le bloc JSON-LD en bas de page -->
+        <table class="hours">
+          <caption class="eyebrow" style="text-align:left;caption-side:top;margin-bottom:6px">Horaires d'ouverture</caption>
+          <tbody>
+            <tr><th style="color:#fff">Lundi</th><td style="color:#A9B4BF">8h30 – 12h · 13h30 – 17h30</td></tr>
+            <tr><th style="color:#fff">Mardi</th><td style="color:#A9B4BF">8h30 – 12h · 13h30 – 18h</td></tr>
+            <tr><th style="color:#fff">Mercredi</th><td style="color:#A9B4BF">13h30 – 18h</td></tr>
+            <tr><th style="color:#fff">Jeudi</th><td style="color:#A9B4BF">8h30 – 12h · 13h30 – 18h</td></tr>
+            <tr><th style="color:#fff">Vendredi</th><td style="color:#A9B4BF">8h30 – 12h · 13h30 – 18h</td></tr>
+            <tr><th style="color:#fff">Samedi · Dimanche</th><td style="color:#A9B4BF">Fermé</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p style="margin:0">
+      <strong style="color:#fff">Franck G Photographie</strong> — Studio photo, labo et numérisation à Saint-Juéry, près d'Albi (Tarn).
+      <a href="https://www.franckgphotographie.fr" target="_blank" rel="noopener">Toutes mes prestations photo</a> ·
+      <a href="https://www.facebook.com/FranckGPhotographie" target="_blank" rel="noopener">Facebook</a> ·
+      <a href="https://www.instagram.com/franck_photographie81" target="_blank" rel="noopener">Instagram</a>
+    </p>
+    <p class="kw">Numérisation VHS Albi · Numériser une cassette vidéo dans le Tarn · Transfert Super 8 Albi · Développement pellicule argentique Tarn · Numérisation diapositives Albi · Négatifs sur clé USB · Vinyle sur clé USB Tarn · Cassette audio sur USB Albi · Transfert CD sur clé USB · Labo photo Saint-Juéry</p>
+  </div>
+</footer>
+
+<!-- ============================================================
+     DONNÉES STRUCTURÉES (schema.org)
+     C'est ce bloc qui permet à Google d'afficher l'adresse,
+     le téléphone, les horaires et les questions/réponses.
+     ============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://numerisation.franckgphotographie.fr/#website",
+      "url": "https://numerisation.franckgphotographie.fr/",
+      "name": "Numérisation VHS, Super 8 et photo argentique — Albi / Tarn",
+      "inLanguage": "fr-FR",
+      "publisher": { "@id": "https://numerisation.franckgphotographie.fr/#labo" }
+    },
+    {
+      "@type": ["LocalBusiness", "ProfessionalService"],
+      "@id": "https://numerisation.franckgphotographie.fr/#labo",
+      "name": "Franck G Photographie — Labo photo et numérisation",
+      "alternateName": "Studio Franck G Photographie",
+      "description": "Numérisation de cassettes VHS, K7, films Super 8, diapositives et négatifs, développement de photo argentique, transfert de CD, de cassettes audio et de vinyles sur clé USB. Studio à Saint-Juéry, à 5 minutes d'Albi, dans le Tarn.",
+      "url": "https://numerisation.franckgphotographie.fr/",
+      "telephone": "+33757813640",
+      "email": "franckgalinie.photo@gmail.com",
+      "priceRange": "€€",
+      "currenciesAccepted": "EUR",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "23 avenue Germain Téqui",
+        "addressLocality": "Saint-Juéry",
+        "postalCode": "81160",
+        "addressRegion": "Tarn",
+        "addressCountry": "FR"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": 43.9582, "longitude": 2.2272 },
+      "hasMap": "https://www.google.com/maps/dir/?api=1&destination=23+avenue+Germain+T%C3%A9qui+81160+Saint-Ju%C3%A9ry",
+      "sameAs": [
+        "https://www.franckgphotographie.fr",
+        "https://www.facebook.com/FranckGPhotographie",
+        "https://www.instagram.com/franck_photographie81"
+      ],
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "08:30", "closes": "12:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "13:30", "closes": "17:30" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Thursday","Friday"], "opens": "08:30", "closes": "12:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Thursday","Friday"], "opens": "13:30", "closes": "18:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "13:30", "closes": "18:00" }
+      ],
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "Tarn (81)" },
+        { "@type": "City", "name": "Albi" },
+        { "@type": "City", "name": "Saint-Juéry" },
+        { "@type": "City", "name": "Lescure-d'Albigeois" },
+        { "@type": "City", "name": "Arthès" },
+        { "@type": "City", "name": "Carmaux" },
+        { "@type": "City", "name": "Gaillac" },
+        { "@type": "City", "name": "Castres" },
+        { "@type": "City", "name": "Mazamet" },
+        { "@type": "City", "name": "Graulhet" },
+        { "@type": "City", "name": "Lavaur" },
+        { "@type": "City", "name": "Réalmont" },
+        { "@type": "City", "name": "Cordes-sur-Ciel" },
+        { "@type": "City", "name": "Saint-Sulpice-la-Pointe" },
+        { "@type": "City", "name": "Rabastens" },
+        { "@type": "City", "name": "Valence-d'Albigeois" }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Numérisation et développement — Albi et Tarn",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Numérisation de cassettes VHS, VHS-C, Hi8, Video8 et MiniDV sur clé USB", "areaServed": "Tarn" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Numérisation de bobines de films Super 8, 8 mm et 9,5 mm", "areaServed": "Tarn" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Développement de pellicule photo argentique couleur et noir et blanc", "areaServed": "Tarn" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Numérisation de négatifs et de diapositives en haute définition", "areaServed": "Tarn" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Transfert de CD et de cassettes audio sur clé USB", "areaServed": "Tarn" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Transfert de disques vinyles 33, 45 et 78 tours sur clé USB", "areaServed": "Tarn" } }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://numerisation.franckgphotographie.fr/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Où faire numériser une cassette VHS dans le Tarn ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Au studio Franck G Photographie, 23 avenue Germain Téqui à Saint-Juéry, à cinq minutes du centre d'Albi. Le dépôt se fait aux heures d'ouverture, sans rendez-vous, et le devis est établi devant vous. C'est aussi le point de dépôt pour les habitants de Carmaux, Gaillac, Réalmont, Valence-d'Albigeois et de tout l'Albigeois." }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien coûte la numérisation d'une VHS ou d'une bobine Super 8 ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Le tarif dépend du format, de la durée des bandes et du nombre de supports. Le prix est communiqué gratuitement au dépôt au studio de Saint-Juéry, ou par téléphone au 07 57 81 36 40." }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien de temps faut-il pour numériser mes supports ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Une cassette se lit en temps réel : deux heures de VHS demandent deux heures de transfert. Le délai dépend donc du volume déposé et il est annoncé dès le dépôt. En cas d'échéance précise, le travail peut être organisé en conséquence." }
+        },
+        {
+          "@type": "Question",
+          "name": "Peut-on encore faire développer une pellicule argentique aujourd'hui ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Oui. Les pellicules couleur et noir et blanc, en 135 comme en 120, ainsi que les appareils jetables, sont pris en charge au studio de Saint-Juéry, près d'Albi. Une pellicule oubliée depuis des années donne encore, très souvent, des images exploitables." }
+        },
+        {
+          "@type": "Question",
+          "name": "Mes bobines sont abîmées, collées ou moisies : est-ce perdu ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Pas forcément. Une amorce cassée, une bande collée ou un léger voile de moisissure se traitent régulièrement. Ces supports continuent toutefois de se dégrader avec le temps : le diagnostic au studio est gratuit." }
+        },
+        {
+          "@type": "Question",
+          "name": "Sur quel support est-ce que je récupère mes fichiers ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sur clé USB, sur votre propre disque dur externe, sur DVD ou par lien de téléchargement. Les vidéos sont livrées en MP4, les photos en JPEG haute définition et les enregistrements sonores en MP3 ou WAV." }
+        },
+        {
+          "@type": "Question",
+          "name": "Je n'ai plus de magnétoscope ni de projecteur, est-ce un problème ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Non. Le matériel de lecture n'est pas nécessaire de votre côté : il suffit d'apporter les cassettes, les bobines ou les diapositives au studio." }
+        },
+        {
+          "@type": "Question",
+          "name": "Faut-il prendre rendez-vous pour déposer ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Non, le dépôt se fait librement du lundi au vendredi pendant les heures d'ouverture. Un appel au 07 57 81 36 40 est conseillé pour un volume important ou pour un déplacement depuis Castres, Mazamet ou Lavaur." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>

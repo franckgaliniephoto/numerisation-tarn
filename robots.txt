@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://numerisation.franckgphotographie.fr/sitemap.xml
