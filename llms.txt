@@ -86,8 +86,11 @@ Villefranche-d'Albigeois, Alban, Ambialet, Trébas, Puylaurens et Soual.
 ## Pages
 
 - [Page principale](https://franckgaliniephoto.github.io/numerisation-tarn/) : présentation complète, prestations, tarifs, formats acceptés, guide d'identification des supports, zone desservie, questions fréquentes, adresse et horaires.
+- [Numérisation VHS à Albi](https://franckgaliniephoto.github.io/numerisation-tarn/numerisation-vhs-albi.html) : préparation des cassettes, déroulement du transfert, limites liées à l’état des bandes et conseils de sauvegarde.
+- [Numérisation Super 8 dans le Tarn](https://franckgaliniephoto.github.io/numerisation-tarn/numerisation-super-8-tarn.html) : préparation et examen des bobines, transfert numérique et présence éventuelle d’une piste sonore.
+- [Numérisation de diapositives et négatifs](https://franckgaliniephoto.github.io/numerisation-tarn/numerisation-diapositives-negatifs-albi.html) : tri des lots, niveau de détail, classement et conservation des originaux.
 - [Questions fréquentes](https://franckgaliniephoto.github.io/numerisation-tarn/#faq) : 19 questions-réponses sur les prix, les délais, les formats, la qualité obtenue, la restitution des fichiers et la confidentialité.
 - [Tarifs](https://franckgaliniephoto.github.io/numerisation-tarn/#tarifs) : ce qui entre dans le calcul du prix et comment obtenir un devis.
 - [Reconnaître ses supports](https://franckgaliniephoto.github.io/numerisation-tarn/#reconnaitre) : repères pour identifier une VHS-C, une Hi8, une MiniDV, un film Super 8, un 8 mm, un 9,5 mm Pathé, un négatif ou une diapositive.
 
-Dernière mise à jour : 4 août 2026.
+Dernière mise à jour : 6 août 2026.
