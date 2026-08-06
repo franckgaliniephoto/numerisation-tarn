@@ -91,7 +91,7 @@ Ces points sont signalés par des commentaires `<!-- ... -->` dans `index.html` 
 | **Fourchettes de prix** | section *Tarifs*, encadré « À COMPLÉTER » | Le seul élément vraiment manquant. Même « à partir de X € la cassette » suffit à retenir la visite — et donne aux assistants IA quelque chose à citer. |
 | **Horaires** | section *Infos pratiques*, bloc `En bref` **et** bloc JSON-LD en bas | Ils doivent être identiques aux trois endroits, ainsi que sur Google Business Profile et sur franckgphotographie.fr. |
 | **Formats traités** | sections *Prestations* et *Formats* | Retirez ce que vous ne faites pas : une promesse non tenue génère des appels perdus et de mauvais avis. |
-| **Coordonnées GPS** | JSON-LD (`43.9582 / 2.2272`) | Approximatives. Clic droit sur votre studio dans Google Maps → les coordonnées exactes s'affichent. |
+| **Coordonnées GPS** | JSON-LD (`43.94851456213975 / 2.210739448460117`) | Coordonnées exactes du studio, harmonisées le 6 août 2026. |
 | **Distances** | section *Zone desservie* | Estimations routières, indiquées « ≈ ». Corrigez si l'une vous paraît fausse. |
 | **Réseaux sociaux** | pied de page + `sameAs` | Vérifiez les deux URLs. |
 

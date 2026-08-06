@@ -13,7 +13,7 @@ celles de la page https://franckgaliniephoto.github.io/numerisation-tarn/
 - **Adresse** : 23 avenue Germain Téqui, 81160 Saint-Juéry, Tarn, France
 - **Téléphone** : 07 57 81 36 40 (+33 7 57 81 36 40)
 - **E-mail** : franckgalinie.photo@gmail.com
-- **Coordonnées GPS** : 43.9582, 2.2272
+- **Coordonnées GPS** : 43.94851456213975, 2.210739448460117
 - **Accès** : parking devant le studio, accès de plain-pied
 - **Site des prestations photo** : https://www.franckgphotographie.fr
 
