@@ -1,45 +1,79 @@
 # Site vitrine — Numérisation VHS, Super 8, argentique · Albi / Tarn
 
-Page unique, statique, sans dépendance ni formulaire. Elle se charge quasi instantanément (la vitesse est un critère de classement Google).
+Site statique, sans dépendance ni formulaire, hébergé sur GitHub Pages.
 
-**Fichiers :** `index.html` · `404.html` · `robots.txt` · `sitemap.xml` · `llms.txt` · `favicon.svg` · `og-numerisation-vhs-super8-albi-tarn.png`
+**Pages :** accueil (`index.html`) + trois guides par support
+(`numerisation-vhs-albi.html`, `numerisation-super-8-tarn.html`,
+`numerisation-diapositives-negatifs-albi.html`) + page d'erreur (`404.html`).
+
+**Fichiers techniques :** `robots.txt` · `sitemap.xml` · `llms.txt` · `favicon.svg` ·
+`og-numerisation-vhs-super8-albi-tarn.png` · `scripts/` · `.github/workflows/`
+
+Adresse actuelle : **https://franckgaliniephoto.github.io/numerisation-tarn/**
 
 ---
 
-## ⚠️ À lire en premier : l'adresse du site
+## Brancher un nom de domaine (exemple : `numerisationtarn.fr` chez IONOS)
 
-Le site est en ligne à l'adresse **`https://franckgaliniephoto.github.io/numerisation-tarn/`**.
+Passer sur un vrai nom de domaine est le meilleur investissement restant. Trois raisons concrètes :
 
-Le sous-domaine `numerisation.franckgphotographie.fr` qui figurait dans les fichiers **n'existe pas** : il n'a aucun enregistrement DNS. Or toutes les balises d'adresse du site pointaient vers lui — `canonical`, Open Graph, sitemap, données structurées.
+- **`robots.txt` devient enfin lu.** Sur une adresse `github.io/numerisation-tarn/`, les robots ne consultent que `franckgaliniephoto.github.io/robots.txt`, qui appartient à un autre dépôt : le `robots.txt` du site est purement décoratif, et le sitemap n'est jamais découvert tout seul.
+- **Un nom explicite inspire confiance** dans les résultats de recherche et se dicte au téléphone.
+- **L'adresse vous appartient.** Si vous quittez un jour GitHub Pages, vous emportez le référencement acquis ; une adresse `github.io` est perdue.
 
-Concrètement, la page en ligne disait à Google : *« mon adresse officielle n'est pas ici, elle est là-bas »* — en désignant une adresse qui ne répond pas. Une page dans cette situation n'est pas indexée : elle ne peut apparaître sur aucune recherche. C'était, et de loin, le point le plus coûteux du site.
+### Étape 1 — chez IONOS, créer les enregistrements DNS
 
-Toutes les adresses ont donc été basculées sur l'URL GitHub Pages réellement en ligne. Le site est désormais indexable **en l'état, sans aucune manipulation de votre part.**
+Achetez le domaine, puis allez dans **Domaines & SSL → `numerisationtarn.fr` → DNS**.
 
-### Si vous voulez malgré tout le sous-domaine (recommandé à terme)
+IONOS crée d'office des enregistrements vers sa page de parking : **supprimez ou remplacez les enregistrements A et AAAA existants du domaine nu (`@`)**, et vérifiez qu'aucune **redirection de domaine** n'est active (une redirection IONOS empêche GitHub Pages de fonctionner).
 
-`franckgphotographie.fr` a déjà une ancienneté et une réputation aux yeux de Google. Un `github.io` tout neuf repart de zéro. Le sous-domaine récupérerait une partie de cette confiance — mais il faut d'abord le créer, **dans cet ordre** :
+Créez ensuite exactement ceci :
 
-1. Chez votre hébergeur de domaine, créez un enregistrement **CNAME** : `numerisation` → `franckgaliniephoto.github.io`
-2. Attendez que l'adresse `numerisation.franckgphotographie.fr` réponde réellement dans un navigateur.
-3. Dans **Settings → Pages → Custom domain**, saisissez `numerisation.franckgphotographie.fr`, cochez **Enforce HTTPS**.
-4. **Seulement ensuite**, remplacez l'adresse partout, d'un coup :
+| Type | Nom / Hôte | Valeur | TTL |
+|---|---|---|---|
+| A | `@` | `185.199.108.153` | 1 h |
+| A | `@` | `185.199.109.153` | 1 h |
+| A | `@` | `185.199.110.153` | 1 h |
+| A | `@` | `185.199.111.153` | 1 h |
+| AAAA | `@` | `2606:50c0:8000::153` | 1 h |
+| AAAA | `@` | `2606:50c0:8001::153` | 1 h |
+| AAAA | `@` | `2606:50c0:8002::153` | 1 h |
+| AAAA | `@` | `2606:50c0:8003::153` | 1 h |
+| CNAME | `www` | `franckgaliniephoto.github.io` | 1 h |
+
+Les quatre adresses A sont celles de GitHub Pages — elles sont identiques pour tout le monde, il n'y a rien à personnaliser. Les AAAA servent aux visiteurs en IPv6 ; elles sont facultatives mais recommandées. Le `CNAME` sur `www` fait que `www.numerisationtarn.fr` mène au même site.
+
+### Étape 2 — attendre que le domaine réponde vraiment
+
+Comptez de quelques minutes à quelques heures. Tapez `numerisationtarn.fr` dans un navigateur : tant que vous voyez la page de parking IONOS ou une erreur, **n'allez pas plus loin**.
+
+### Étape 3 — basculer le site
+
+Une seule commande met à jour l'adresse partout (balises canonical, Open Graph, sitemap, `llms.txt`, données structurées, liens de la page 404) et crée le fichier `CNAME` :
 
 ```bash
-sed -i 's|https://franckgaliniephoto.github.io/numerisation-tarn|https://numerisation.franckgphotographie.fr|g' \
-  index.html sitemap.xml robots.txt llms.txt 404.html
+./scripts/set-domain.sh numerisationtarn.fr
+git add -A && git commit -m "Bascule le site vers numerisationtarn.fr" && git push
 ```
 
-Puis, dans `404.html`, remplacez les liens `/numerisation-tarn/` par `/`.
+> **L'ordre compte.** Faire l'étape 3 avant que le DNS ne réponde, c'est exactement l'erreur qui avait mis ce site hors index en juillet : une balise canonical qui désigne une adresse morte fait disparaître la page des résultats. Ne l'inversez jamais.
 
-Ne faites jamais l'étape 4 avant les étapes 1 à 3 : c'est exactement ce qui a mis le site hors index.
+### Étape 4 — GitHub et Search Console
+
+1. **Settings → Pages** : le champ *Custom domain* doit afficher `numerisationtarn.fr` (le fichier `CNAME` l'a renseigné). Attendez le message vert de vérification DNS, puis cochez **Enforce HTTPS** — le certificat peut mettre jusqu'à une heure à être émis.
+2. **Search Console** : créez une **propriété de domaine** pour `numerisationtarn.fr` (vérification par un enregistrement TXT à ajouter chez IONOS). C'est plus complet qu'une propriété par préfixe d'URL : elle couvre `www`, le domaine nu, HTTP et HTTPS d'un coup.
+3. Soumettez-y `https://numerisationtarn.fr/sitemap.xml`, puis demandez l'indexation de la page d'accueil.
+4. Mettez à jour le lien du site sur votre **fiche Google Business Profile**, sur `franckgphotographie.fr`, sur Facebook et Instagram.
+
+L'ancienne adresse `github.io` continuera de rediriger automatiquement vers le nouveau domaine : rien n'est perdu.
 
 ---
 
-## 1. Mise en ligne sur GitHub Pages
+## Mise en ligne sur GitHub Pages
 
-1. **Settings → Pages** → Source : `Deploy from a branch` → Branch : `main` / dossier `/ (root)` → *Save*.
-2. Deux minutes plus tard, le site est en ligne.
+**Settings → Pages** → Source : `Deploy from a branch` → Branch : `main` / dossier `/ (root)`.
+
+Chaque `push` sur `main` déclenche un déploiement. **Vérifiez l'onglet Actions après chaque modification** : un déploiement peut échouer (file d'attente GitHub saturée, délai dépassé), et dans ce cas le site en ligne reste figé sur la version précédente sans aucun avertissement. C'est arrivé le 6 août 2026 : les trois guides étaient dans le dépôt mais n'ont jamais été publiés. Un déploiement en échec se relance avec le bouton *Re-run all jobs*.
 
 ---
 

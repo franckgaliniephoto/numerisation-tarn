@@ -19,11 +19,7 @@ celles de la page https://franckgaliniephoto.github.io/numerisation-tarn/
 
 ## Horaires d'ouverture
 
-- Lundi : 8h30–12h et 13h30–17h30
-- Mardi : 8h30–12h et 13h30–18h
-- Mercredi : 13h30–18h
-- Jeudi : 8h30–12h et 13h30–18h
-- Vendredi : 8h30–12h et 13h30–18h
+- Du lundi au vendredi : 9h–12h et 13h30–18h
 - Samedi et dimanche : fermé
 
 Le dépôt se fait librement pendant les heures d'ouverture, sans rendez-vous.
@@ -86,9 +82,9 @@ Villefranche-d'Albigeois, Alban, Ambialet, Trébas, Puylaurens et Soual.
 ## Pages
 
 - [Page principale](https://franckgaliniephoto.github.io/numerisation-tarn/) : présentation complète, prestations, tarifs, formats acceptés, guide d'identification des supports, zone desservie, questions fréquentes, adresse et horaires.
-- [Numérisation VHS à Albi](https://franckgaliniephoto.github.io/numerisation-tarn/numerisation-vhs-albi.html) : préparation des cassettes, déroulement du transfert, limites liées à l’état des bandes et conseils de sauvegarde.
-- [Numérisation Super 8 dans le Tarn](https://franckgaliniephoto.github.io/numerisation-tarn/numerisation-super-8-tarn.html) : préparation et examen des bobines, transfert numérique et présence éventuelle d’une piste sonore.
-- [Numérisation de diapositives et négatifs](https://franckgaliniephoto.github.io/numerisation-tarn/numerisation-diapositives-negatifs-albi.html) : tri des lots, niveau de détail, classement et conservation des originaux.
+- [Numérisation VHS et cassettes vidéo à Albi](https://franckgaliniephoto.github.io/numerisation-tarn/numerisation-vhs-albi.html) : reconnaître VHS, VHS-C, S-VHS, Hi8, Video8, Digital8, MiniDV et Betamax ; pourquoi une bande magnétique se démagnétise, se colle ou moisit ; transfert en temps réel ; définition réellement atteignable (une VHS contient environ 240 lignes, aucun traitement n'invente de détail absent) ; sauvegarde après numérisation. 7 questions-réponses.
+- [Numérisation Super 8 et 8 mm dans le Tarn](https://franckgaliniephoto.github.io/numerisation-tarn/numerisation-super-8-tarn.html) : distinguer Super 8 (petites perforations, à partir de 1965), 8 mm Double 8 (grandes perforations) et 9,5 mm Pathé (perforation unique au centre du film) ; durée d'une bobine (15 m ≈ 3 à 4 min, 60 m ≈ 15 min, 120 m ≈ 30 min, 240 m ≈ 1 h à 18 images/seconde) ; syndrome du vinaigre, rétraction, moisissures, collures ; numérisation image par image plutôt que par projection. 7 questions-réponses.
+- [Numérisation de diapositives et de négatifs près d'Albi](https://franckgaliniephoto.github.io/numerisation-tarn/numerisation-diapositives-negatifs-albi.html) : distinguer diapositive, négatif 135, négatif 120, plan-film, planche contact et plaque de verre ; estimer un volume (panier Carousel 80 ou 140 vues, magasin droit 36 ou 50) ; choisir la définition selon l'usage ; dérives de couleur des Ektachrome et stabilité des Kodachrome ; pourquoi il ne faut pas trier avant de venir. 7 questions-réponses.
 - [Questions fréquentes](https://franckgaliniephoto.github.io/numerisation-tarn/#faq) : 19 questions-réponses sur les prix, les délais, les formats, la qualité obtenue, la restitution des fichiers et la confidentialité.
 - [Tarifs](https://franckgaliniephoto.github.io/numerisation-tarn/#tarifs) : ce qui entre dans le calcul du prix et comment obtenir un devis.
 - [Reconnaître ses supports](https://franckgaliniephoto.github.io/numerisation-tarn/#reconnaitre) : repères pour identifier une VHS-C, une Hi8, une MiniDV, un film Super 8, un 8 mm, un 9,5 mm Pathé, un négatif ou une diapositive.

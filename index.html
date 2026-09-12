@@ -10,19 +10,19 @@
      Toutes les URLs ci-dessous pointent vers l'adresse GitHub Pages
      réellement en ligne : https://franckgaliniephoto.github.io/numerisation-tarn/
 
-     Le sous-domaine numerisation.franckgphotographie.fr n'existe pas
-     (aucun enregistrement DNS). Tant qu'il n'est pas créé, il ne doit
-     apparaître nulle part : une balise canonical qui pointe vers une
-     adresse morte fait sortir la page de l'index Google.
+     POUR BASCULER SUR UN NOM DE DOMAINE (voir README, § « Brancher un
+     nom de domaine ») — IMPÉRATIVEMENT DANS CET ORDRE :
+     1. créer les enregistrements DNS chez le bureau d'enregistrement ;
+     2. VÉRIFIER que le domaine répond vraiment dans un navigateur ;
+     3. seulement ensuite, une seule commande fait tout le reste :
+        ./scripts/set-domain.sh numerisationtarn.fr
+     4. GitHub : Settings > Pages > Custom domain, puis « Enforce HTTPS ».
 
-     POUR BASCULER PLUS TARD SUR LE SOUS-DOMAINE (voir README, § 1) :
-     1. créer le CNAME chez l'hébergeur du domaine ;
-     2. Settings > Pages > Custom domain sur GitHub ;
-     3. seulement ensuite, remplacer l'adresse partout :
-        sed -i 's|https://franckgaliniephoto.github.io/numerisation-tarn|https://numerisation.franckgphotographie.fr|g' index.html sitemap.xml robots.txt llms.txt 404.html
+     Une balise canonical qui pointe vers un domaine pas encore actif fait
+     sortir le site de l'index Google : ne jamais inverser 2 et 3.
 
      À VÉRIFIER AVANT MISE EN LIGNE
-     - horaires : section « Infos pratiques » ET bloc JSON-LD en bas
+     - horaires : identiques dans « En bref », « Infos pratiques » ET le JSON-LD
      - coordonnées GPS exactes (43.94851456213975 / 2.210739448460117)
      - formats réellement traités (sections « Prestations » et « Formats »)
      - fourchettes de prix : section « Tarifs » (marquées À COMPLÉTER)
@@ -59,7 +59,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:alt" content="Numérisation VHS, Super 8, diapositives et argentique — studio Franck G Photographie à Saint-Juéry, près d'Albi">
-<meta property="og:updated_time" content="2026-08-06T15:00:00+02:00">
+<meta property="og:updated_time" content="2026-09-12T09:00:00+02:00">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Numérisation VHS, Super 8, diapositives et photo argentique — Albi / Tarn">
@@ -410,7 +410,7 @@ address{font-style:normal;font-size:1.05rem;line-height:1.7}
       <dl>
         <div><dt>Adresse</dt><dd><strong>23 avenue Germain Téqui, 81160 Saint-Juéry (Tarn)</strong> — parking devant le studio, accès de plain-pied</dd></div>
         <div><dt>Téléphone</dt><dd><strong><a href="tel:+33757813640">07 57 81 36 40</a></strong></dd></div>
-        <div><dt>Horaires</dt><dd>Lundi 8h30–12h et 13h30–17h30 · Mardi, jeudi et vendredi 8h30–12h et 13h30–18h · Mercredi 13h30–18h · Fermé samedi et dimanche</dd></div>
+        <div><dt>Horaires</dt><dd>Du lundi au vendredi, 9h–12h et 13h30–18h · Fermé samedi et dimanche</dd></div>
         <div><dt>Ce qui est traité</dt><dd>VHS, VHS-C, S-VHS, Hi8, Video8, Digital8, MiniDV, Betamax · Super 8, 8 mm, 9,5 mm Pathé · diapositives et négatifs 135, 120, 6×6, 6×9 · pellicules couleur C-41 et noir &amp; blanc · cassettes audio, DAT, MiniDisc, CD · vinyles 33, 45 et 78 tours</dd></div>
         <div><dt>Restitution</dt><dd>Clé USB, votre disque dur externe, DVD ou lien de téléchargement — vidéos en MP4, photos en JPEG haute définition, son en MP3 ou WAV</dd></div>
         <div><dt>Zone desservie</dt><dd>Albi, Saint-Juéry, Carmaux, Gaillac, Réalmont, Castres, Mazamet, Graulhet, Lavaur, Cordes-sur-Ciel et l'ensemble du département du Tarn</dd></div>
@@ -428,6 +428,7 @@ address{font-style:normal;font-size:1.05rem;line-height:1.7}
         <li><a href="#reconnaitre">Reconnaître vos supports</a></li>
         <li><a href="#apropos">Qui s'en occupe</a></li>
         <li><a href="#zone">Zone desservie</a></li>
+        <li><a href="#guides-numerisation">Guides par support</a></li>
         <li><a href="#faq">Questions fréquentes</a></li>
         <li><a href="#infos">Adresse et horaires</a></li>
       </ol>
@@ -796,6 +797,34 @@ address{font-style:normal;font-size:1.05rem;line-height:1.7}
   </div>
 </section>
 
+<!-- ================= GUIDES PAR SUPPORT ================= -->
+<section class="section" id="guides-numerisation" style="padding-top:0" aria-labelledby="guides-title">
+  <div class="wrap">
+    <div class="section__head">
+      <p class="eyebrow">Conseils par support</p>
+      <h2 id="guides-title">Préparer vos souvenirs avant leur numérisation</h2>
+      <p>Chaque support vieillit différemment et se prépare différemment. Ces trois guides détaillent, pour un type d'archive donné, ce qu'il faut vérifier avant de venir, ce qui se passe au studio et ce que l'on peut raisonnablement en attendre.</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <h3>Cassettes VHS et vidéos de famille</h3>
+        <p>Reconnaître VHS, VHS-C, Hi8 et MiniDV, juger l'état d'une bande, comprendre le transfert en temps réel et l'organisation des fichiers.</p>
+        <p class="spec" style="border-top:1px solid var(--line);padding-top:14px"><a href="numerisation-vhs-albi.html">Lire le guide VHS →</a></p>
+      </article>
+      <article class="card">
+        <h3>Bobines Super 8 et 8 mm</h3>
+        <p>Distinguer Super 8, Double 8 et 9,5 mm Pathé, repérer le syndrome du vinaigre, préparer des bobines de 15 à 240 mètres.</p>
+        <p class="spec" style="border-top:1px solid var(--line);padding-top:14px"><a href="numerisation-super-8-tarn.html">Lire le guide Super 8 →</a></p>
+      </article>
+      <article class="card">
+        <h3>Diapositives et négatifs</h3>
+        <p>Trier des paniers entiers, comprendre la résolution utile selon l'usage, savoir ce qu'un dépoussiérage récupère — et ce qu'il ne récupère pas.</p>
+        <p class="spec" style="border-top:1px solid var(--line);padding-top:14px"><a href="numerisation-diapositives-negatifs-albi.html">Lire le guide diapositives →</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- ================= FAQ ================= -->
 <!-- Toute modification d'une réponse doit être reportée à l'identique
      dans le bloc FAQPage en bas de page, sinon Google ignore le balisage. -->
@@ -940,29 +969,15 @@ address{font-style:normal;font-size:1.05rem;line-height:1.7}
         <table class="hours">
           <caption class="eyebrow" style="text-align:left;caption-side:top;margin-bottom:6px">Horaires d'ouverture</caption>
           <tbody>
-            <tr><th>Lundi</th><td>8h30 – 12h · 13h30 – 17h30</td></tr>
-            <tr><th>Mardi</th><td>8h30 – 12h · 13h30 – 18h</td></tr>
-            <tr><th>Mercredi</th><td>13h30 – 18h</td></tr>
-            <tr><th>Jeudi</th><td>8h30 – 12h · 13h30 – 18h</td></tr>
-            <tr><th>Vendredi</th><td>8h30 – 12h · 13h30 – 18h</td></tr>
+            <tr><th>Lundi</th><td>9h – 12h · 13h30 – 18h</td></tr>
+            <tr><th>Mardi</th><td>9h – 12h · 13h30 – 18h</td></tr>
+            <tr><th>Mercredi</th><td>9h – 12h · 13h30 – 18h</td></tr>
+            <tr><th>Jeudi</th><td>9h – 12h · 13h30 – 18h</td></tr>
+            <tr><th>Vendredi</th><td>9h – 12h · 13h30 – 18h</td></tr>
             <tr><th>Samedi · Dimanche</th><td>Fermé</td></tr>
           </tbody>
         </table>
       </div>
-    </div>
-  </div>
-</section>
-
-
-<section id="guides-numerisation" aria-labelledby="guides-title">
-  <div class="container">
-    <p class="eyebrow">Conseils par support</p>
-    <h2 id="guides-title">Préparer vos souvenirs avant leur numérisation</h2>
-    <p>Chaque support vieillit différemment. Consultez le guide correspondant pour préparer vos archives et comprendre les étapes du transfert.</p>
-    <div class="cards">
-      <article class="card"><h3>VHS et vidéos familiales</h3><p>Formats, état des bandes, organisation des fichiers et sauvegarde.</p><a href="numerisation-vhs-albi.html">Guide de numérisation VHS à Albi</a></article>
-      <article class="card"><h3>Films Super 8</h3><p>Préparation des bobines, examen de la pellicule et restitution numérique.</p><a href="numerisation-super-8-tarn.html">Guide de numérisation Super 8 dans le Tarn</a></article>
-      <article class="card"><h3>Diapositives et négatifs</h3><p>Tri des lots, choix du niveau de détail et classement des images.</p><a href="numerisation-diapositives-negatifs-albi.html">Guide des diapositives et négatifs</a></article>
     </div>
   </div>
 </section>
@@ -978,7 +993,7 @@ address{font-style:normal;font-size:1.05rem;line-height:1.7}
       <a href="https://www.instagram.com/franck_photographie81" target="_blank" rel="noopener">Instagram</a>
     </p>
     <p class="kw">Numérisation VHS Albi · Numériser une cassette vidéo dans le Tarn · Transfert Super 8 Albi · Développement pellicule argentique Tarn · Numérisation diapositives Albi · Négatifs sur clé USB · Vinyle sur clé USB Tarn · Cassette audio sur USB Albi · Transfert CD sur clé USB · Labo photo Saint-Juéry · Numérisation Hi8 et MiniDV Tarn · Prix numérisation VHS Albi · Numérisation films de famille Carmaux, Gaillac, Castres, Réalmont</p>
-    <p class="updated">Page mise à jour le <time datetime="2026-08-04">4 août 2026</time></p>
+    <p class="updated">Page mise à jour le <time datetime="2026-09-12">12 septembre 2026</time></p>
   </div>
 </footer>
 
@@ -1014,7 +1029,7 @@ address{font-style:normal;font-size:1.05rem;line-height:1.7}
       "primaryImageOfPage": { "@id": "https://franckgaliniephoto.github.io/numerisation-tarn/#image" },
       "breadcrumb": { "@id": "https://franckgaliniephoto.github.io/numerisation-tarn/#breadcrumb" },
       "datePublished": "2026-07-22",
-      "dateModified": "2026-08-04",
+      "dateModified": "2026-09-12",
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": ["#en-bref", "#faq-titre"]
@@ -1124,11 +1139,8 @@ address{font-style:normal;font-size:1.05rem;line-height:1.7}
         "https://www.instagram.com/franck_photographie81"
       ],
       "openingHoursSpecification": [
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "08:30", "closes": "12:00" },
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "13:30", "closes": "17:30" },
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Thursday","Friday"], "opens": "08:30", "closes": "12:00" },
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Thursday","Friday"], "opens": "13:30", "closes": "18:00" },
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "13:30", "closes": "18:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "12:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "13:30", "closes": "18:00" },
         { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday","Sunday"], "opens": "00:00", "closes": "00:00" }
       ],
       "areaServed": [
