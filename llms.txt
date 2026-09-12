@@ -89,4 +89,4 @@ Villefranche-d'Albigeois, Alban, Ambialet, Trébas, Puylaurens et Soual.
 - [Tarifs](https://franckgaliniephoto.github.io/numerisation-tarn/#tarifs) : ce qui entre dans le calcul du prix et comment obtenir un devis.
 - [Reconnaître ses supports](https://franckgaliniephoto.github.io/numerisation-tarn/#reconnaitre) : repères pour identifier une VHS-C, une Hi8, une MiniDV, un film Super 8, un 8 mm, un 9,5 mm Pathé, un négatif ou une diapositive.
 
-Dernière mise à jour : 6 août 2026.
+Dernière mise à jour : 12 septembre 2026.
