@@ -9,7 +9,7 @@ Site statique, sans dépendance ni formulaire, hébergé sur GitHub Pages.
 **Fichiers techniques :** `robots.txt` · `sitemap.xml` · `llms.txt` · `favicon.svg` ·
 `og-numerisation-vhs-super8-albi-tarn.png` · `scripts/` · `.github/workflows/`
 
-Adresse actuelle : **https://franckgaliniephoto.github.io/numerisation-tarn/**
+Adresse actuelle : **https://numerisationtarn.fr/**
 
 ---
 
@@ -17,7 +17,7 @@ Adresse actuelle : **https://franckgaliniephoto.github.io/numerisation-tarn/**
 
 Passer sur un vrai nom de domaine est le meilleur investissement restant. Trois raisons concrètes :
 
-- **`robots.txt` devient enfin lu.** Sur une adresse `github.io/numerisation-tarn/`, les robots ne consultent que `franckgaliniephoto.github.io/robots.txt`, qui appartient à un autre dépôt : le `robots.txt` du site est purement décoratif, et le sitemap n'est jamais découvert tout seul.
+- **`robots.txt` est enfin lu.** Sur l'ancienne adresse `github.io/numerisation-tarn/`, les robots ne consultaient que `franckgaliniephoto.github.io/robots.txt`, qui appartient à un autre dépôt : le `robots.txt` du site était purement décoratif et le sitemap n'était jamais découvert tout seul. Servi à la racine de `numerisationtarn.fr`, il fonctionne normalement.
 - **Un nom explicite inspire confiance** dans les résultats de recherche et se dicte au téléphone.
 - **L'adresse vous appartient.** Si vous quittez un jour GitHub Pages, vous emportez le référencement acquis ; une adresse `github.io` est perdue.
 
@@ -112,7 +112,7 @@ Nouveau fichier destiné aux moteurs de réponse : il résume en texte clair l'e
 
 `robots.txt` autorise par ailleurs explicitement les robots de ChatGPT, Claude, Perplexity, Gemini, Mistral et Apple.
 
-> **Limite à connaître :** sur une adresse `github.io/numerisation-tarn/`, le fichier `robots.txt` n'est pas lu par les robots — ils ne consultent que `franckgaliniephoto.github.io/robots.txt`, qui appartient à un autre dépôt. Ce fichier ne deviendra pleinement actif qu'avec le sous-domaine. En attendant, **soumettez le sitemap à la main dans Search Console** (voir § 4.e).
+> **Résolu depuis le passage à `numerisationtarn.fr`.** Tant que le site vivait sur `github.io/numerisation-tarn/`, ce fichier n'était pas lu par les robots : ils ne consultent que le `robots.txt` de la racine du domaine, qui appartenait à un autre dépôt. Servi désormais à la racine de `numerisationtarn.fr`, il est pris en compte et le sitemap y est découvert automatiquement.
 
 ---
 
@@ -161,7 +161,7 @@ Ajoutez sur `franckgphotographie.fr` un lien bien visible vers ce site, avec un 
 
 ### e) Search Console — à faire maintenant
 
-Créez un compte sur [search.google.com/search-console](https://search.google.com/search-console), ajoutez le site en préfixe d'URL `https://franckgaliniephoto.github.io/numerisation-tarn/` (la balise de vérification est déjà dans la page), puis :
+Créez un compte sur [search.google.com/search-console](https://search.google.com/search-console), ajoutez le site en préfixe d'URL `https://numerisationtarn.fr/` (la balise de vérification est déjà dans la page), puis :
 
 1. **Sitemaps** → soumettez `sitemap.xml`. C'est indispensable ici, puisque `robots.txt` n'est pas lu sur une adresse `github.io` de ce type.
 2. **Inspection d'URL** → collez l'adresse du site → *Demander une indexation*. La page n'ayant jamais pu être indexée à cause de la balise canonical, il faut relancer Google explicitement.

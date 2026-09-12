@@ -9,7 +9,7 @@ Changer de nom de domaine = changer BASE ici et relancer le script.
 import json
 import os
 
-BASE = "https://franckgaliniephoto.github.io/numerisation-tarn/"
+BASE = "https://numerisationtarn.fr/"
 OG = BASE + "og-numerisation-vhs-super8-albi-tarn.png"
 TEL_A = "07 57 81 36 40"
 TEL_E164 = "+33757813640"

@@ -2,30 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://franckgaliniephoto.github.io/numerisation-tarn/</loc>
+    <loc>https://numerisationtarn.fr/</loc>
     <lastmod>2026-09-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://franckgaliniephoto.github.io/numerisation-tarn/og-numerisation-vhs-super8-albi-tarn.png</image:loc>
+      <image:loc>https://numerisationtarn.fr/og-numerisation-vhs-super8-albi-tarn.png</image:loc>
       <image:title>Numérisation VHS, Super 8, diapositives et argentique — Albi / Tarn</image:title>
       <image:caption>Studio Franck G Photographie, 23 avenue Germain Téqui à Saint-Juéry, à 5 minutes d'Albi : numérisation de cassettes VHS, de films Super 8, de diapositives et de négatifs, développement argentique et transfert audio.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://franckgaliniephoto.github.io/numerisation-tarn/numerisation-vhs-albi.html</loc>
+    <loc>https://numerisationtarn.fr/numerisation-vhs-albi.html</loc>
     <lastmod>2026-09-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://franckgaliniephoto.github.io/numerisation-tarn/numerisation-super-8-tarn.html</loc>
+    <loc>https://numerisationtarn.fr/numerisation-super-8-tarn.html</loc>
     <lastmod>2026-09-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://franckgaliniephoto.github.io/numerisation-tarn/numerisation-diapositives-negatifs-albi.html</loc>
+    <loc>https://numerisationtarn.fr/numerisation-diapositives-negatifs-albi.html</loc>
     <lastmod>2026-09-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>

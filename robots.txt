@@ -1,13 +1,10 @@
 # Franck G Photographie — Numérisation VHS, Super 8, diapositives et argentique
 # Saint-Juéry (81160), à 5 min d'Albi — Tarn
 #
-# ATTENTION : sur une "project page" GitHub Pages, ce fichier est servi à
-# l'adresse .../numerisation-tarn/robots.txt et les robots ne le lisent PAS :
-# ils ne consultent que https://franckgaliniephoto.github.io/robots.txt,
-# qui appartient au dépôt racine du compte.
-# Ce fichier ne devient donc réellement actif qu'une fois le site installé
-# sur son propre domaine (voir README, § 1). En attendant, le sitemap doit
-# être soumis à la main dans Google Search Console.
+# Ce fichier est servi à la racine du domaine (https://numerisationtarn.fr/robots.txt)
+# et il est donc réellement lu par les robots, contrairement à l'ancienne
+# adresse github.io/numerisation-tarn/ où il était ignoré.
+# La directive Sitemap ci-dessous permet la découverte automatique du sitemap.
 
 # ---------- moteurs de recherche ----------
 User-agent: *
@@ -83,4 +80,4 @@ Allow: /
 User-agent: meta-externalagent
 Allow: /
 
-Sitemap: https://franckgaliniephoto.github.io/numerisation-tarn/sitemap.xml
+Sitemap: https://numerisationtarn.fr/sitemap.xml
