@@ -282,6 +282,10 @@ p{margin:0 0 1em}
 .dark .eyebrow::before{background:#8FC6D8}
 .dark .section__head p{color:#A9B4BF}
 .dark a{color:#8FC6D8}
+/* variante claire du bouton secondaire : sur fond sombre, le .btn--ghost
+   par defaut (bordure et texte encre) serait invisible */
+.dark .btn--ghost{border-color:rgba(255,255,255,.34);color:#fff}
+.dark .btn--ghost:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.6)}
 .fmt{display:grid;gap:1px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.13);border-radius:3px;overflow:hidden}
 .fmt__row{background:var(--ink);padding:18px clamp(16px,2vw,24px);display:grid;gap:6px}
 .fmt__k{font-family:var(--display);font-weight:600;font-size:1rem;color:#fff}
@@ -959,8 +963,9 @@ address{font-style:normal;font-size:1.05rem;line-height:1.7}
           81160 Saint-Juéry (Tarn)<br>
           <a href="mailto:franckgalinie.photo@gmail.com">franckgalinie.photo@gmail.com</a>
         </address>
-        <p style="margin-top:22px">
+        <p style="margin-top:22px;display:flex;flex-wrap:wrap;gap:12px">
           <a class="btn btn--call" href="https://www.google.com/maps/dir/?api=1&amp;destination=23+avenue+Germain+T%C3%A9qui+81160+Saint-Ju%C3%A9ry" target="_blank" rel="noopener">Itinéraire vers le studio</a>
+          <a class="btn btn--ghost" href="https://www.franckgphotographie.fr/numerisation" target="_blank" rel="noopener">Numérisation sur franckgphotographie.fr</a>
         </p>
         <p style="color:#8C99A5;font-size:.92rem;margin-top:18px">Parking devant le studio. Accès de plain-pied. Depuis Albi, comptez environ 6 km par la route d'Arthès et de Saint-Juéry, soit cinq à dix minutes.</p>
       </div>
