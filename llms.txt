@@ -19,7 +19,7 @@ celles de la page https://numerisationtarn.fr/
 
 ## Horaires d'ouverture
 
-- Du lundi au vendredi : 9h–12h et 13h30–18h
+- Du lundi au vendredi : 9h–12h et 14h–18h
 - Samedi et dimanche : fermé
 
 Le dépôt se fait librement pendant les heures d'ouverture, sans rendez-vous.
@@ -89,4 +89,4 @@ Villefranche-d'Albigeois, Alban, Ambialet, Trébas, Puylaurens et Soual.
 - [Tarifs](https://numerisationtarn.fr/#tarifs) : ce qui entre dans le calcul du prix et comment obtenir un devis.
 - [Reconnaître ses supports](https://numerisationtarn.fr/#reconnaitre) : repères pour identifier une VHS-C, une Hi8, une MiniDV, un film Super 8, un 8 mm, un 9,5 mm Pathé, un négatif ou une diapositive.
 
-Dernière mise à jour : 12 septembre 2026.
+Dernière mise à jour : 27 décembre 2026.
