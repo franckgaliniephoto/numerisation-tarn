@@ -124,6 +124,8 @@ font-family:var(--mono);font-size:1.3rem;color:var(--grease);line-height:1}
 .dark{background:var(--ink);color:#E4E9ED}
 .dark h2{color:#fff}
 .dark a{color:#8FC6D8}
+.dark .btn--ghost{border-color:rgba(255,255,255,.34);color:#fff}
+.dark .btn--ghost:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.6)}
 .dark .eyebrow{color:#8FC6D8}
 .dark .eyebrow::before{background:#8FC6D8}
 .contact-line{font-family:var(--display);font-weight:800;font-size:clamp(1.4rem,3.6vw,2rem);
@@ -307,7 +309,10 @@ padding:20px 22px;text-decoration:none;color:var(--ink)}
       23 avenue Germain Téqui<br>
       81160 Saint-Juéry (Tarn)
     </address>
-    <p style="margin-top:20px"><a class="btn btn--call" href="https://www.google.com/maps/dir/?api=1&destination=23+avenue+Germain+T%C3%A9qui+81160+Saint-Ju%C3%A9ry" target="_blank" rel="noopener">Itinéraire vers le studio</a></p>
+    <p style="margin-top:20px;display:flex;flex-wrap:wrap;gap:12px">
+      <a class="btn btn--call" href="https://www.google.com/maps/dir/?api=1&destination=23+avenue+Germain+T%C3%A9qui+81160+Saint-Ju%C3%A9ry" target="_blank" rel="noopener">Itinéraire vers le studio</a>
+      <a class="btn btn--ghost" href="https://www.franckgphotographie.fr/numerisation" target="_blank" rel="noopener">Numérisation sur franckgphotographie.fr</a>
+    </p>
     <p style="color:#8C99A5;font-size:.92rem;margin-top:16px">Dépôt sans rendez-vous du lundi au vendredi. Parking devant le studio, accès de plain-pied.</p>
   </div>
 </section>

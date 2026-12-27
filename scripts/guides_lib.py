@@ -15,6 +15,7 @@ TEL_A = "07 57 81 36 40"
 TEL_E164 = "+33757813640"
 MAPS = ("https://www.google.com/maps/dir/?api=1&destination="
         "23+avenue+Germain+T%C3%A9qui+81160+Saint-Ju%C3%A9ry")
+PHOTO_NUM = "https://www.franckgphotographie.fr/numerisation"
 GEO = (43.94851456213975, 2.210739448460117)
 TODAY = "2026-09-12"
 
@@ -102,6 +103,8 @@ font-family:var(--mono);font-size:1.3rem;color:var(--grease);line-height:1}
 .dark{background:var(--ink);color:#E4E9ED}
 .dark h2{color:#fff}
 .dark a{color:#8FC6D8}
+.dark .btn--ghost{border-color:rgba(255,255,255,.34);color:#fff}
+.dark .btn--ghost:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.6)}
 .dark .eyebrow{color:#8FC6D8}
 .dark .eyebrow::before{background:#8FC6D8}
 .contact-line{font-family:var(--display);font-weight:800;font-size:clamp(1.4rem,3.6vw,2rem);
@@ -340,7 +343,10 @@ SHELL = """<!DOCTYPE html>
       23 avenue Germain Téqui<br>
       81160 Saint-Juéry (Tarn)
     </address>
-    <p style="margin-top:20px"><a class="btn btn--call" href="{maps}" target="_blank" rel="noopener">Itinéraire vers le studio</a></p>
+    <p style="margin-top:20px;display:flex;flex-wrap:wrap;gap:12px">
+      <a class="btn btn--call" href="{maps}" target="_blank" rel="noopener">Itinéraire vers le studio</a>
+      <a class="btn btn--ghost" href="{photo_num}" target="_blank" rel="noopener">Numérisation sur franckgphotographie.fr</a>
+    </p>
     <p style="color:#8C99A5;font-size:.92rem;margin-top:16px">Dépôt sans rendez-vous du lundi au vendredi. Parking devant le studio, accès de plain-pied.</p>
   </div>
 </section>
@@ -397,7 +403,7 @@ def build(pg, others):
     html = SHELL.format(
         title=pg["title"], desc=pg["desc"], url=url, og=OG, og_title=pg["og_title"],
         lat=GEO[0], lon=GEO[1], css=CSS, fonts=FONTS,
-        tel_e164=TEL_E164, tel_a=TEL_A, maps=MAPS,
+        tel_e164=TEL_E164, tel_a=TEL_A, maps=MAPS, photo_num=PHOTO_NUM,
         crumb=pg["crumb"], eyebrow=pg["eyebrow"], h1=pg["h1"], lede=pg["lede"],
         brief_intro=pg["brief_intro"], brief_rows=rows(pg["brief"]),
         body=pg["body"], faq_title=pg["faq_title"], faq_html=faq_block(pg["faq"]),
