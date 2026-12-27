@@ -36,9 +36,9 @@ def note(*paras):
 # ─────────────────────────────────────────────────────────── VHS ──
 vhs = {
     "slug": "numerisation-vhs-albi.html",
-    "title": "Numérisation de cassettes VHS à Albi : formats, état des bandes et délais",
+    "title": "Numériser ses cassettes VHS : le guide | Albi, Tarn",
     "og_title": "Numériser ses cassettes VHS — le guide, studio près d'Albi",
-    "desc": "Reconnaître VHS, VHS-C, Hi8, Video8 et MiniDV, juger l'état d'une bande, comprendre le transfert en temps réel et la qualité réellement atteignable. Studio à Saint-Juéry, à 5 min d'Albi (Tarn).",
+    "desc": "Reconnaître VHS, VHS-C, Hi8 ou MiniDV, juger l'état d'une bande et savoir ce qu'on peut encore en tirer. Studio à Saint-Juéry, à 5 min d'Albi (Tarn).",
     "crumb": "Guide VHS et cassettes vidéo",
     "eyebrow": "Guide par support — cassettes vidéo",
     "h1": "Numériser ses <em>cassettes VHS</em> : ce qu'il faut savoir avant de venir",
@@ -107,9 +107,9 @@ vhs["body"] = "\n\n".join([
 # ────────────────────────────────────────────────────── Super 8 ──
 s8 = {
     "slug": "numerisation-super-8-tarn.html",
-    "title": "Numérisation de films Super 8 et 8 mm dans le Tarn : formats, bobines et état",
+    "title": "Numériser ses bobines Super 8 : le guide | Tarn",
     "og_title": "Numériser ses bobines Super 8 — le guide, studio près d'Albi",
-    "desc": "Distinguer Super 8, Double 8 et 9,5 mm Pathé, estimer la durée d'une bobine, repérer le syndrome du vinaigre et les collures. Numérisation image par image au studio de Saint-Juéry, près d'Albi (Tarn).",
+    "desc": "Distinguer Super 8, Double 8 et 9,5 mm Pathé, estimer la durée d'une bobine, repérer le syndrome du vinaigre. Studio à Saint-Juéry, près d'Albi (Tarn).",
     "crumb": "Guide Super 8 et films de famille",
     "eyebrow": "Guide par support — bobines de film",
     "h1": "Numériser ses bobines <em>Super 8</em> et 8 mm : le guide",
@@ -180,9 +180,9 @@ s8["body"] = "\n\n".join([
 # ──────────────────────────────────────── Diapositives / négatifs ──
 dia = {
     "slug": "numerisation-diapositives-negatifs-albi.html",
-    "title": "Numérisation de diapositives et de négatifs à Albi : formats, tri et résolution",
+    "title": "Numériser diapositives et négatifs : guide | Albi",
     "og_title": "Numériser ses diapositives et négatifs — le guide, près d'Albi",
-    "desc": "Distinguer négatif, diapositive et plan-film, estimer le volume d'un lot, choisir la résolution utile selon l'usage. Numérisation haute définition au studio de Saint-Juéry, à 5 min d'Albi (Tarn).",
+    "desc": "Distinguer négatif, diapositive et plan-film, estimer un volume, choisir la définition utile. Studio à Saint-Juéry, à 5 min d'Albi (Tarn).",
     "crumb": "Guide diapositives et négatifs",
     "eyebrow": "Guide par support — photographie argentique",
     "h1": "Numériser ses <em>diapositives</em> et ses négatifs : le guide",
